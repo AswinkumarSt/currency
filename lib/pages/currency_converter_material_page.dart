@@ -33,7 +33,7 @@ class _CurrencyConverterMaterialPageState
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
             Text(
-              result.toString(),
+              'INR ${result.toString()}',
               style: TextStyle(fontWeight: FontWeight.bold, fontSize: 50),
             ),
             Padding(
